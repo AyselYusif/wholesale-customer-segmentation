@@ -1,0 +1,22 @@
+{
+  "dataset_rows": 440,
+  "dataset_columns": 8,
+  "numeric_features": 6,
+  "missing": 0,
+  "duplicates": 0,
+  "negative": 0,
+  "seed": 42,
+  "k": 2,
+  "selected": "K-Means",
+  "pc1": 0.44077751785700686,
+  "pc2": 0.2719491714858689,
+  "pca_2d": 0.7127266893428758,
+  "elbow_k": 3,
+  "method_ari": 0.6389458877668904,
+  "aligned_agreement": 0.9,
+  "stability_mean": 1.0,
+  "stability_min": 1.0,
+  "sklearn": "1.8.0",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5"
+}
